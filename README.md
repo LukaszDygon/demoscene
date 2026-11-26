@@ -32,6 +32,7 @@ To regenerate the clips after adding a demo to `index.html`, run `node tools/thu
 | [CLEAVE](demos/cleave-64k) | 64k | Techno: dub to peak-time, cell division under seven microscopes, GPU reaction-diffusion |
 | [COWBELL GRAND PRIX](demos/cowbell-grand-prix-64k) | 64k | Drift phonk at 130 BPM: a kart race through a megacity with ridiculous powerups, settled by a rubber duck |
 | [UNDERGLOW](demos/underglow-64k) | 64k | Memphis-style phonk at 96 BPM: a night drive from a garage through downtown and a car meet to an overlook above the moonlit city |
+| [LONG DUSK](demos/long-dusk-64k) | 64k | Liquid drum and bass at 172 BPM in just intonation: alien plants and animals on a tidally locked red-dwarf planet, a herd walking into the night side |
 
 Each demo folder has `src/`, `build.py` (rebuilds `dist/` and checks the budget) and a README with its timeline and assumptions.
 
