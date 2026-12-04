@@ -32,7 +32,11 @@ To regenerate the clips after adding a demo to `index.html`, run `node tools/thu
 | [CLEAVE](demos/cleave-64k) | 64k | Techno: dub to peak-time, cell division under seven microscopes, GPU reaction-diffusion |
 | [COWBELL GRAND PRIX](demos/cowbell-grand-prix-64k) | 64k | Drift phonk at 130 BPM: a kart race through a megacity with ridiculous powerups, settled by a rubber duck |
 | [UNDERGLOW](demos/underglow-64k) | 64k | Memphis-style phonk at 96 BPM: a night drive from a garage through downtown and a car meet to an overlook above the moonlit city |
+| [HOME, MADE](demos/home-made-64k) | 64k | Library funk at 112 BPM: a captioned factory tour from a nail to a house to a printed neighbourhood, each chapter a step up in scale |
 | [LONG DUSK](demos/long-dusk-64k) | 64k | Liquid drum and bass at 172 BPM in just intonation: alien plants and animals on a tidally locked red-dwarf planet, a herd walking into the night side |
+| [THE PAISLEY DOOR](demos/paisley-door-64k) | 64k | Wordless acid rock in 4/4, 7/4 and 6/8: a silkscreen poster comes alive, a grey figure follows a red petal through op-art, paisley and fractal coasts to a great sun and comes home in colour |
+| [SEEDFALL](demos/seedfall-64k) | 64k | Wordless acid folk in 6/8 and 7/8: a raymarched dandelion seed falls, germinates, climbs a fractal forest and blooms into a Mandelbulb-hearted flower, on 16 mm film |
+| [WET SHOW](demos/wet-show-64k) | 64k | Wordless raga rock in Bhimpalasi, alap to jhala: a liquid light show on an overhead projector, one drop of dye becoming two, a colony, a fractal mandala and one drop again, GPU fluid and reaction-diffusion |
 
 Each demo folder has `src/`, `build.py` (rebuilds `dist/` and checks the budget) and a README with its timeline and assumptions.
 
